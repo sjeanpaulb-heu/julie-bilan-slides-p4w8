@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Julie · Bilan — slides</title>
+<style>
+:root{--ink:#1d2433;--mut:#5d667a;--bg:#f6f4ef;--acc:#2f4bd8;--acc2:#e8ecff;--line:#dfe2ea;--gold:#b9892b;--ok:#1f8a5b}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font:20px/1.55 Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);overflow:hidden}
+.slide{display:none;height:100vh;padding:7vh 8vw 12vh;flex-direction:column;justify-content:center}
+.slide.on{display:flex}
+.k{font:700 15px system-ui,sans-serif;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+h1{font-size:64px;line-height:1.1;margin:0 0 18px}
+h2{font-size:46px;line-height:1.15;margin:0 0 22px}
+p{margin:10px 0;max-width:1000px}
+.big{font-size:30px}
+ul{margin:8px 0;padding-left:26px}
+li{margin:12px 0;font-size:26px}
+.quote{border-left:5px solid var(--gold);padding:6px 24px;margin:20px 0;font-style:italic;font-size:29px;color:#3a4357;max-width:1000px}
+.note{background:var(--acc2);border-left:6px solid var(--acc);border-radius:8px;padding:16px 22px;margin:20px 0;font-size:25px;max-width:1000px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:26px 0;max-width:1100px}
+.st{background:var(--acc2);border-radius:14px;padding:18px 20px;font-family:system-ui,sans-serif}
+.st b{display:block;font:700 34px Georgia,serif;color:var(--acc)}
+.st span{font-size:16px;color:var(--mut)}
+.bar{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 50px;gap:16px;align-items:center;margin:12px 0;font:22px system-ui,sans-serif;max-width:1000px}
+.bar .t{height:14px;background:#e4e6ef;border-radius:9px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--acc)}
+.bar.hi .t i{background:var(--ok)}.bar.lo .t i{background:#d9822b}
+.bar em{font-style:normal;color:var(--mut);text-align:right;font-size:22px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px;max-width:1200px}
+.cols4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px;max-width:1200px}
+.mini{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}
+.mini h3{margin:0 0 8px;font-size:24px;color:var(--acc)}
+.mini p{font-size:19px;font-family:system-ui,sans-serif;color:var(--ink);margin:0}
+.ph{font-family:system-ui,sans-serif;font-size:18px}
+.ph div{padding:8px 0;border-top:1px solid var(--line)}
+.ph div:first-child{border:0}
+.ph b{font-family:Georgia,serif;font-size:19px;color:var(--acc)}
+.ph span{color:var(--mut);font-size:16px}
+table{border-collapse:collapse;font:23px system-ui,sans-serif;margin-top:14px}
+th,td{padding:12px 20px 12px 0;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--gold);font-size:15px;letter-spacing:.08em;text-transform:uppercase;border-top:0}
+.title-slide{background:linear-gradient(135deg,#1b2a6b,#2f4bd8);color:#fff}
+.title-slide .k{color:#ffd98a}
+.title-slide p{opacity:.92;font-family:system-ui,sans-serif;font-size:24px}
+#hud{position:fixed;right:22px;bottom:16px;font:14px system-ui,sans-serif;color:var(--mut)}
+#bar{position:fixed;left:0;bottom:0;height:5px;background:var(--acc);transition:width .2s}
+#hint{position:fixed;left:22px;bottom:16px;font:13px system-ui,sans-serif;color:var(--mut)}
+@media print{#hud,#bar,#hint{display:none}.slide{display:flex;height:auto;page-break-after:always}}
+</style></head><body>
+
+<section class="slide title-slide on">
+<div class="k">Bilan d'apprentissage</div>
+<h1>Julie, voici ton bilan</h1>
+<p>Écrit à partir de tes réponses · méthode Fluency Blocks</p>
+</section>
+
+<section class="slide">
+<div class="k">Pour commencer</div>
+<h2>Ce que j'ai retenu de toi</h2>
+<div class="stats">
+<div class="st"><b>B1–B2 bas</b><span>ton niveau ressenti</span></div>
+<div class="st"><b>590</b><span>TOEIC · écoute 375, lecture 215</span></div>
+<div class="st"><b>C1</b><span>ton objectif à terme</span></div>
+<div class="st"><b>20 min</b><span>par jour, sans te forcer</span></div>
+</div>
+<p class="big">Un CDI en avant-vente IoT, des entretiens sans stress, l'international, les voyages, ta famille au Royaume-Uni : l'anglais est ton pont. On commence par là, solidement.</p>
+</section>
+
+<section class="slide">
+<div class="k">Ta phrase clé</div>
+<div class="quote">« Je crois comprendre mieux que je ne parle, et je ne me sens pas encore fluide. »</div>
+<p class="big">C'est exactement le profil sur lequel la méthode marche le mieux : <b>tu as déjà la compréhension, il faut débloquer la sortie.</b></p>
+</section>
+
+<section class="slide">
+<div class="k">1 · Ce que tu ressens</div>
+<h2>Une vraie envie, un stress modéré</h2>
+<div class="bar hi"><span>Fierté quand ça marche</span><div class="t"><i style="width:100%"></i></div><em>5</em></div>
+<div class="bar hi"><span>Envie, curiosité</span><div class="t"><i style="width:80%"></i></div><em>4</em></div>
+<div class="bar lo"><span>Stress · peur de se tromper · le blanc</span><div class="t"><i style="width:60%"></i></div><em>3</em></div>
+<div class="quote">« Quand je chante en anglais… les mots sortent tout seuls, parce que je connais la mélodie et que je n'ai pas peur de me tromper. »</div>
+<div class="note"><b>Ta musique est un outil de travail.</b> Rythme, mélodie, répétition : c'est le cœur du shadowing.</div>
+</section>
+
+<section class="slide">
+<div class="k">2 · Écouter</div>
+<h2>Tu comprends déjà, il manque des briques</h2>
+<ul>
+<li><b>Freins :</b> vocabulaire, accents différents, dépendance aux sous-titres.</li>
+<li><b>Dans ta tête :</b> si tu bloques sur un mot, tu perds la suite de la phrase.</li>
+<li><b>Ton besoin :</b> l'oral rapide — conversations, téléphone, visio, réunions, voyage.</li>
+</ul>
+<div class="note"><b>Le réflexe à acquérir :</b> lâcher le mot qu'on rate et rattraper le morceau suivant. On le travaille exprès.</div>
+</section>
+
+<section class="slide">
+<div class="k">3 · Parler</div>
+<h2>Ta confiance à l'oral : 2 sur 5</h2>
+<ul>
+<li><b>Ce qui bloque :</b> chercher tes mots, peur des fautes, sentiment d'être trop lente.</li>
+<li><b>Le plus facile :</b> en tête à tête, avec un ami, ou toi-même à voix haute.</li>
+</ul>
+<div class="note"><b>Notre approche :</b> des <b>blocs de langue tout faits</b> pour les situations qui comptent. Tu ne construis plus la phrase, tu la sors. Moins de construction, plus de réflexes : c'est ça, la fluidité.</div>
+</section>
+
+<section class="slide">
+<div class="k">4 · Ta façon d'apprendre</div>
+<h2>Du concret, du vécu, de la répétition</h2>
+<div class="bar hi"><span>Avec des exemples concrets</span><div class="t"><i style="width:100%"></i></div><em>5</em></div>
+<div class="bar hi"><span>Quand c'est lié à ma vie</span><div class="t"><i style="width:100%"></i></div><em>5</em></div>
+<div class="bar hi"><span>Quand on m'explique la règle</span><div class="t"><i style="width:80%"></i></div><em>4</em></div>
+<div class="bar hi"><span>En entendant plusieurs fois</span><div class="t"><i style="width:80%"></i></div><em>4</em></div>
+<div class="bar lo"><span>En l'écrivant</span><div class="t"><i style="width:40%"></i></div><em>2</em></div>
+<div class="note">Chaque règle arrivera avec une phrase réelle, tirée de <b>ton</b> monde : un entretien IoT, un voyage, un repas en famille. Pas de grammaire à froid.</div>
+</section>
+
+<section class="slide">
+<div class="k">5 · Le français aide ou gêne ?</div>
+<h2>Ce qui te piège en anglais</h2>
+<div class="bar lo"><span>Les temps verbaux</span><div class="t"><i style="width:80%"></i></div><em>4</em></div>
+<div class="bar lo"><span>Certains sons</span><div class="t"><i style="width:80%"></i></div><em>4</em></div>
+<div class="bar lo"><span>L'écrit ≠ l'oral</span><div class="t"><i style="width:80%"></i></div><em>4</em></div>
+<div class="bar hi"><span>L'ordre des mots</span><div class="t"><i style="width:40%"></i></div><em>2</em></div>
+<p class="big">Bonne nouvelle : <b>l'ordre des mots ne te pose pas de souci.</b> Les temps se travaillent par l'exemple, les sons par l'oreille avec le shadowing.</p>
+</section>
+
+<section class="slide">
+<div class="k">6 · Ton plan, version Fluency Blocks</div>
+<h2>20 minutes par jour, 4 blocs de 5</h2>
+<div class="cols4">
+<div class="mini"><h3>1 · Phrases essentielles</h3><p>5 phrases utiles par jour, dans une scène précise.</p></div>
+<div class="mini"><h3>2 · Écoute</h3><p>30–60 secondes, 3 fois : le sens, puis les mots, puis sans lire.</p></div>
+<div class="mini"><h3>3 · Shadowing</h3><p>Tu répètes avec l'audio, rythme et mélodie. Ta guitare en alliée.</p></div>
+<div class="mini"><h3>4 · Ta voix</h3><p>60 secondes à voix haute sur une scène de ta vie. Correction franche.</p></div>
+</div>
+<div class="note"><b>Pourquoi ce plan est le tien :</b> exemples et vécu (5/5), répétition (4/5), petites doses, correction franche, pas de grammaire à froid.</div>
+</section>
+
+<section class="slide">
+<div class="k">7 · Tes scènes</div>
+<h2>Les situations sur lesquelles on commence</h2>
+<div class="cols">
+<div class="mini"><h3>Entretien &amp; client IoT</h3><div class="ph">
+<div><b>Could you tell me a bit more about the role?</b><br><span>Pouvez-vous m'en dire plus sur le poste ?</span></div>
+<div><b>Let me make sure I understood.</b><br><span>Laissez-moi vérifier que j'ai bien compris.</span></div>
+<div><b>Could you repeat that, please?</b><br><span>Pouvez-vous répéter, s'il vous plaît ?</span></div></div></div>
+<div class="mini"><h3>Voyage</h3><div class="ph">
+<div><b>Could you tell me how to get to…?</b><br><span>Pouvez-vous m'indiquer comment aller à… ?</span></div>
+<div><b>I have a reservation under…</b><br><span>J'ai une réservation au nom de…</span></div>
+<div><b>What would you recommend?</b><br><span>Que me recommandez-vous ?</span></div></div></div>
+<div class="mini"><h3>Famille &amp; conversation</h3><div class="ph">
+<div><b>How have you been?</b><br><span>Comment vas-tu depuis tout ce temps ?</span></div>
+<div><b>Sorry, I didn't catch that.</b><br><span>Désolée, je n'ai pas saisi.</span></div>
+<div><b>Can you say that more slowly?</b><br><span>Peux-tu le dire plus lentement ?</span></div></div></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="k">8 · Après l'anglais</div>
+<h2>Une chose à la fois</h2>
+<div class="quote">« Mon but aujourd'hui est d'apprendre l'anglais, le reste est facultatif pour le moment. »</div>
+<p class="big">Respecté. Les autres langues viendront après, <b>avec la méthode que tu auras apprise ici</b> : apprendre à apprendre une fois pour toutes (5/5). L'anglais sera ton pont.</p>
+</section>
+
+<section class="slide">
+<div class="k">9 · Notre séance</div>
+<h2>Le programme</h2>
+<table>
+<tr><th>Quand</th><th>Quoi</th></tr>
+<tr><td>0–10 min</td><td>Ton bilan ensemble : ce qui te ressemble, ce que je corrige.</td></tr>
+<tr><td>10–25 min</td><td>La méthode en vrai : une scène d'entretien, écoute, shadowing, ta voix.</td></tr>
+<tr><td>25–40 min</td><td>Ton plan des 2 premières semaines, ajusté à ta vie.</td></tr>
+<tr><td>40–60 min</td><td>Tes questions, et on fixe la première pratique.</td></tr>
+</table>
+<div class="note">Tu as demandé des corrections franches plutôt que des encouragements pour rien. C'est comme ça que je travaille. Tu as déjà tout ce qu'il faut pour passer de B1 à B2.</div>
+</section>
+
+<div id="hud"></div><div id="bar"></div><div id="hint">← → pour naviguer</div>
+<script>
+var s=document.querySelectorAll('.slide'),i=0;
+function show(n){i=Math.max(0,Math.min(s.length-1,n));s.forEach(function(e,j){e.classList.toggle('on',j===i)});
+document.getElementById('hud').textContent=(i+1)+' / '+s.length;
+document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';
+history.replaceState(null,'','#'+(i+1));}
+document.addEventListener('keydown',function(e){
+if(['ArrowRight','ArrowDown','PageDown',' '].indexOf(e.key)>-1){e.preventDefault();show(i+1)}
+if(['ArrowLeft','ArrowUp','PageUp'].indexOf(e.key)>-1){e.preventDefault();show(i-1)}
+if(e.key==='Home')show(0);if(e.key==='End')show(s.length-1)});
+document.addEventListener('click',function(){show(i+1)});
+var h=parseInt((location.hash||'').slice(1));show(isNaN(h)?0:h-1);
+</script>
+</body></html>
