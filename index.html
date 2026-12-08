@@ -43,6 +43,7 @@ th{color:var(--gold);font-size:15px;letter-spacing:.08em;text-transform:uppercas
 .title-slide .k{color:#ffd98a}
 .title-slide p{opacity:.92;font-family:system-ui,sans-serif;font-size:24px}
 #hud{position:fixed;right:22px;bottom:16px;font:14px system-ui,sans-serif;color:var(--mut)}
+body.ontitle #hud,body.ontitle #hint{color:#c7d2fe}
 #bar{position:fixed;left:0;bottom:0;height:5px;background:var(--acc);transition:width .2s}
 #hint{position:fixed;left:22px;bottom:16px;font:13px system-ui,sans-serif;color:var(--mut)}
 @media print{#hud,#bar,#hint{display:none}.slide{display:flex;height:auto;page-break-after:always}}
@@ -181,12 +182,14 @@ var s=document.querySelectorAll('.slide'),i=0;
 function show(n){i=Math.max(0,Math.min(s.length-1,n));s.forEach(function(e,j){e.classList.toggle('on',j===i)});
 document.getElementById('hud').textContent=(i+1)+' / '+s.length;
 document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';
-history.replaceState(null,'','#'+(i+1));}
+history.replaceState(null,'','#'+(i+1));
+document.body.classList.toggle('ontitle',i===0);}
 document.addEventListener('keydown',function(e){
 if(['ArrowRight','ArrowDown','PageDown',' '].indexOf(e.key)>-1){e.preventDefault();show(i+1)}
 if(['ArrowLeft','ArrowUp','PageUp'].indexOf(e.key)>-1){e.preventDefault();show(i-1)}
 if(e.key==='Home')show(0);if(e.key==='End')show(s.length-1)});
 document.addEventListener('click',function(){show(i+1)});
+window.addEventListener('hashchange',function(){var n=parseInt((location.hash||'').slice(1));if(!isNaN(n))show(n-1)});
 var h=parseInt((location.hash||'').slice(1));show(isNaN(h)?0:h-1);
 </script>
 </body></html>
